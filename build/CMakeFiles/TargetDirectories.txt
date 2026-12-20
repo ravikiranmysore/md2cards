@@ -1,0 +1,15 @@
+G:/QT_projects/md2cards/build/CMakeFiles/md2cards_lib.dir
+G:/QT_projects/md2cards/build/CMakeFiles/md2cards.dir
+G:/QT_projects/md2cards/build/CMakeFiles/tst_CardParser.dir
+G:/QT_projects/md2cards/build/CMakeFiles/md2cards_gui.dir
+G:/QT_projects/md2cards/build/CMakeFiles/test.dir
+G:/QT_projects/md2cards/build/CMakeFiles/edit_cache.dir
+G:/QT_projects/md2cards/build/CMakeFiles/rebuild_cache.dir
+G:/QT_projects/md2cards/build/CMakeFiles/md2cards_lib_autogen_timestamp_deps.dir
+G:/QT_projects/md2cards/build/CMakeFiles/md2cards_lib_autogen.dir
+G:/QT_projects/md2cards/build/CMakeFiles/md2cards_autogen_timestamp_deps.dir
+G:/QT_projects/md2cards/build/CMakeFiles/md2cards_autogen.dir
+G:/QT_projects/md2cards/build/CMakeFiles/tst_CardParser_autogen_timestamp_deps.dir
+G:/QT_projects/md2cards/build/CMakeFiles/tst_CardParser_autogen.dir
+G:/QT_projects/md2cards/build/CMakeFiles/md2cards_gui_autogen_timestamp_deps.dir
+G:/QT_projects/md2cards/build/CMakeFiles/md2cards_gui_autogen.dir
