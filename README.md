@@ -29,3 +29,29 @@ A lightweight Markdown-to-flashcard generator and desktop study viewer built wit
 
 ### Run the Qt Desktop Viewer
     .\build\md2cards_gui.exe
+	
+	
+## Built With an AI Coding Agent Workflow
+
+This project was built using a **spec-first, test-driven AI agent workflow** (**Gemini CLI** + **C++20 / Qt 6**):
+
+```mermaid
+flowchart LR
+    A["1. Spec & Rules<br/>(SPEC.md + GEMINI.md)"] --> B["2. AI Agent Loop<br/>(Gemini CLI)"]
+    B --> C["3. Generate Code & Tests<br/>(src/ + tests/)"]
+    C --> D["4. Compile & Verify<br/>(CMake + Ninja + CTest)"]
+    D -- "If errors" --> B
+    D -- "31/31 Tests Pass" --> E["5. Layer Qt Widgets UI<br/>(md2cards_gui)"]
+```
+
+### Software Architecture
+Keeping the core parser in a static library (`md2cards_lib`) allowed the AI agent to verify all logic with `QTest` before adding the desktop GUI:
+
+```mermaid
+flowchart TD
+    MD["Markdown Notes (*.md)"] --> LIB["md2cards_lib<br/>(CardParser Static Library)"]
+    LIB --> CLI["md2cards.exe<br/>(CLI JSON Exporter)"]
+    LIB --> GUI["md2cards_gui.exe<br/>(Qt Widgets Study Viewer)"]
+    LIB --> TEST["tst_CardParser.exe<br/>(31 Qt Test Cases)"]
+```
+	
